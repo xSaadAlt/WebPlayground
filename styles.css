@@ -1,0 +1,56 @@
+#python {
+  color: rgb(0, 255, 0);
+}
+
+#java {
+  color: rgb(255, 0, 0);
+}
+#javascript {
+  color: rgb(255, 230, 0);
+}
+
+.social {
+  color: rgb(255, 255, 255);
+}
+.social:hover{
+  color: rgb(0, 255, 255);
+}
+
+#about-text {
+  font-family: Arial, sans-serif;
+}
+
+#whoami {
+  font-family: Arial, sans-serif;
+  font-size: 50px;
+}
+
+#loadBut{
+  color: rgb(5, 236, 51);
+  background-color: rgb(0, 0, 0);
+
+}
+#loadBut:hover{
+  color: rgb(0, 0, 0);
+  background-color: rgb(5, 236, 51);
+}
+
+body {
+  background-color: rgb(84, 84, 84);
+} 
+
+.light-mode {
+  color: rgb(0, 0, 0);
+  #whoami {
+    color: rgb(0, 0, 0);
+  }
+  background-color: rgb(255, 255, 255);
+  transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+.dark-mode {
+  color: rgb(255, 255, 255);
+  background-color: rgb(0, 0, 0);
+  transition: background-color 0.5s ease, color 0.5s ease;
+
+}
